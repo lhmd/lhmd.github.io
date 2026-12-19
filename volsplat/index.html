@@ -14,57 +14,6 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
   <script src="js/bootstrap-4.4.1.js"></script>
   <link href="css/bootstrap-4.4.1.css" rel="stylesheet" />
-  <style>
-    /* 使 navbar 背景透明以消除与旁边背景的色差 */
-    .navbar.bg-transparent,
-    .navbar.navbar-light {
-      background-color: transparent !important;
-      border: 0 !important;
-      box-shadow: none !important;
-    }
-    /* 悬停展开下拉菜单 */
-    .navbar .dropdown:hover > .dropdown-menu {
-      display: block;
-    }
-    .navbar .dropdown-toggle::after {
-      vertical-align: 0.12em;
-    }
-    /* 下拉菜单背景与 jumbotron 背景保持一致（Bootstrap 4 默认 #e9ecef） */
-    .jumbotron .navbar .dropdown-menu,
-    .navbar .dropdown-menu {
-      background-color: #e9ecef !important;
-      border: 0 !important;
-      box-shadow: none !important;
-      padding-top: 0.25rem;
-      padding-bottom: 0.25rem;
-      min-width: 12rem;
-    }
-    .navbar .dropdown-item {
-      color: inherit;
-    }
-    .navbar .dropdown-item:hover, .navbar .dropdown-item:focus {
-      background-color: rgba(0, 0, 0, 0.06);
-    }
-
-    /* 确保navbar在所有屏幕尺寸下都保持展开状态 */
-    .navbar-collapse {
-      display: flex !important;
-    }
-    .navbar-toggler {
-      display: none !important;
-    }
-
-    @media (max-width: 768px) {
-      .navbar-nav {
-        flex-direction: row !important;
-        justify-content: center !important;
-      }
-      .navbar-nav .nav-item {
-        margin: 0 10px !important;
-      }
-    }
-
-  </style>
 
   <!-- Add-ones -->
   <script src="js/video-carousel.js"></script>
@@ -115,35 +64,20 @@
 </head>
 
 <body>
-
+  <!-- Extended Version Cross-Link Banner (hidden until release; uncomment to enable)
+  <div style="background: #f4f7fb; border-bottom: 1px solid #d7e0ec; padding: 9px 16px; text-align: center; font-size: 14px; color: #243042;">
+    <span>
+      Extended version available: <strong>VolSplat++</strong> (hierarchical unbounded octree scaling from 2 to 128 posed or pose-free views on a single GPU) &nbsp;&middot;&nbsp;
+      <a href="https://lhmd.top/volsplatpp/" style="color: #1d5fa7; font-weight: 600; text-decoration: underline;">Visit VolSplat++ Project Page &rarr;</a>
+    </span>
+  </div>
+  -->
   <!-- cover -->
   <section>
     <div class="jumbotron text-center mt-0">
       <div class="container">
         <div class="row">
-          <div class="col-12">
-            <nav class="navbar navbar-expand-lg navbar-light bg-transparent" role="navigation" aria-label="main navigation" style="margin: auto;">
-              <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-              </button>
-              <div class="collapse navbar-collapse justify-content-center w-100" id="mainNavbar">
-                <ul class="navbar-nav mx-auto">
-                  <li class="nav-item">
-                    <a class="nav-link" href="https://lhmd.top">
-                      <i class="fas fa-home"></i>
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            </nav>
-          </div>
           <div class="col-10" style="margin: auto;">
-            <div style="display:inline-block; margin: 10px auto 18px; padding: 9px 18px; border-radius: 8px; background: #eef4ea; border: 1px solid #b9cfad; color: #243918; font-size: 0.94rem; line-height: 1.45;">
-              <span style="display:inline-block; padding: 1px 8px; margin-right: 8px; border-radius: 4px; background: #385723; color: #ffffff; font-weight: 700; font-size: 0.78rem; vertical-align: 1px;">NEW</span>
-              Check out our extended work <b>VolSplat++</b>: hierarchical unbounded octree scaling from 2 to 128 posed or pose-free views on a single GPU.
-              <a href="https://lhmd.top/volsplatpp/" style="margin-left: 8px; font-weight: 700; color: #2a5216; text-decoration: underline;">Project Page &rarr;</a>
-              <a href="https://github.com/ziplab/VolSplat" target="_blank" rel="noopener" style="margin-left: 10px; font-weight: 600; color: #385723; text-decoration: underline;">Unified Code</a>
-            </div>
             <!-- add logo favicon.svg at left -->
             <!-- <img src="assets/favicon.svg" alt="VolSplat Logo" style="width: 50px; height: 50px; margin-right: 20px;"> -->
             <h1 style="font-weight: bold">
